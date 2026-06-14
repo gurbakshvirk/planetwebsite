@@ -20,7 +20,7 @@ const planets = {
         "images": {
             "planet": "./assets/mercury'.svg",
             "internal": "./assets/mercury-internal.svg",
-            "geology": "./assets/mercury-surface-geology.svg"
+            "geology": "./assets/mercury-surface-geology.svg" 
         }
     },
     venus: {
@@ -199,8 +199,18 @@ const planetImage = document.getElementById('planetImage');
 const planetName = document.getElementById('planetName');
 const planetDescription = document.getElementById('planetDescription');
 const sourceLink = document.getElementById('sourceLink');
-// console.log(planetName.innerText)
+const geologyBtn = document.getElementById('geologyBtn');
+const structureBtn = document.getElementById('structureBtn');
+const overviewBtn = document.getElementById('overviewBtn');
+const internalImage = document.querySelector('.internal-image');
+const geologyImage = document.querySelector('.geology-image')
 
+console.log(geologyImage.innerHTML)
+const rotationTimeHeading = document.getElementById('rotationTimeHeading');
+const revolutionTimeHeading = document.getElementById('revolutionTimeHeading');
+const radiusHeading = document.getElementById('radiusHeading');
+const temperatureHeading = document.getElementById('temperatureHeading');
+// console.log(planetName.innerText)
 
 let currentPlanet = "mercury";
 let selectedPlanet = "";
@@ -210,6 +220,8 @@ planetList.forEach((planet) => {
     planet.addEventListener('click', () => {
         // console.log(planet.innerText.toLowerCase());
         selectedPlanet = planet.innerText.toLowerCase();
+ internalImage.innerHTML = ``;
+        geologyImage.innerHTML = ``;
         // console.log("Selected Planet = ", selectedPlanet)
         renderPlanet(planet.innerText.toLowerCase())
 
@@ -220,5 +232,33 @@ function renderPlanet(e) {
     const planet = planets[e];
     console.log(planet.name)
     planetName.textContent = planet.name;
+    planetImage.src = planet.images.planet;
+    internalImage.src = planet.images.internal;
+    planetDescription.textContent = planet.overview.content;
+    sourceLink.href = planet.overview.source;
+    temperatureHeading.textContent = `Average Temp. ${planet.temperature}`;
+    radiusHeading.textContent = `Radius ${planet.radius}`;
+    revolutionTimeHeading.textContent = `Revolution Time ${planet.revolution}`;
+    rotationTimeHeading.textContent = `Rotation Time ${planet.rotation}`;
+    // buttons 
+    overviewBtn.addEventListener('click', () => {
+        planetImage.src = planet.images.planet;
+        planetDescription.textContent = planet.overview.content;
+        sourceLink.href = planet.overview.source;
+        internalImage.innerHTML = ``;
+        geologyImage.innerHTML = ``;
+
+    })
+    geologyBtn.addEventListener('click', () => {
+        geologyImage.src = planet.images.geology;
+        planetDescription.textContent = planet.geology.content;
+        sourceLink.href = planet.geology.source;
+        geologyImage.innerHTML = `<img src="${planet.images.geology}" alt="" />`;
+        internalImage.innerHTML = ``;
+
+    })
+    structureBtn.addEventListener('click', () => {
+        internalImage.innerHTML = `<img src="${planet.images.internal}" alt="" />`;
+    })
     // console.log(planet);
 }

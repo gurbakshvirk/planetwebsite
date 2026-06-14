@@ -76,7 +76,7 @@ button {
     padding: 26px 0;
 }
 
-.navbar-buttons ul li{
+.navbar-buttons ul li {
     font-family: var(--font-secondary);
     font-weight: 600;
     font-size: 14px;
@@ -121,6 +121,10 @@ button {
     display: none;
 }
 
+.mobile-planet-nav-buttons {
+    display: none;
+}
+
 .sidebar-planet-list li {
     padding: 22px;
 }
@@ -146,11 +150,23 @@ button {
     grid-column: span 2;
     place-items: center;
     width: 100%;
+    position: relative;
+
 }
 
 .planet-image {
     padding: 60px 0;
-
+    position: relative;
+}
+.internal-image {
+    position: absolute;
+    top: 16%;
+    left: 50%;
+}
+.geology-image{
+     position: absolute;
+    top: 80%;
+    left: 22%;
 }
 
 /* .hero-image img {
@@ -216,6 +232,7 @@ button {
     color: var(--link-color);
     border: 1px solid var(--border-color);
     padding: 12px 28px;
+    display: flex;
     gap: 25px;
     width: 100%;
 }
@@ -284,6 +301,10 @@ button {
 
     .hamburger {
         display: block;
+    }
+
+    .mobile-planet-nav-buttons {
+        display: flex;
     }
 
     .navbar-wrapper {

@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,6 +13,7 @@
         href="https://fonts.googleapis.com/css2?family=Antonio:wght@100..700&family=League+Spartan:wght@100..900&display=swap"
         rel="stylesheet">
 </head>
+
 <body>
     <header class="navbar">
         <section class="main-container ">
@@ -45,14 +47,14 @@
         </div>
         <div class="sidebar">
             <ul class="sidebar-planet-list">
-                    <li><span class=""></span><a href="">Mercury</a><span><img src="" alt=""/></span></li>
-                    <li><span class=""></span><a href="">Venus</a><span><img src="" alt=""/></span></li>
-                    <li><span class=""></span><a href="">earth</a><span><img src="" alt=""/></span></li>
-                    <li><span class=""></span><a href="">mars</a><span><img src="" alt=""/></span></li>
-                    <li><span class=""></span><a href="">jupiter</a><span><img src="" alt=""/></span></li>
-                    <li><span class=""></span><a href="">saturn</a><span><img src="" alt=""/></span></li>
-                    <li><span class=""></span><a href="">uranus</a><span><img src="" alt=""/></span></li>
-                    <li><span class=""></span><a href="">neptune</a><span><img src="" alt=""/></span></li>
+                <li><span class=""></span><a href="">Mercury</a><span><img src="" alt="" /></span></li>
+                <li><span class=""></span><a href="">Venus</a><span><img src="" alt="" /></span></li>
+                <li><span class=""></span><a href="">earth</a><span><img src="" alt="" /></span></li>
+                <li><span class=""></span><a href="">mars</a><span><img src="" alt="" /></span></li>
+                <li><span class=""></span><a href="">jupiter</a><span><img src="" alt="" /></span></li>
+                <li><span class=""></span><a href="">saturn</a><span><img src="" alt="" /></span></li>
+                <li><span class=""></span><a href="">uranus</a><span><img src="" alt="" /></span></li>
+                <li><span class=""></span><a href="">neptune</a><span><img src="" alt="" /></span></li>
             </ul>
         </div>
     </header>
@@ -62,6 +64,12 @@
                 <!-- image container -->
                 <div class="hero-image">
                     <div class="planet-image"><img id="planetImage" src="assets/mercury'.svg" alt="planet-image" />
+                        <span class="internal-image"><img src="" alt="" /></span>
+                        <!-- assets/mercury-internal.svg -->
+                        <span class="geology-image"><img src="" />
+                        <!-- assets/mercury-surface-geology.svg -->
+                    </span>
+                        </span>
                     </div>
                 </div>
                 <!-- headings description and buttons container  -->
@@ -84,13 +92,13 @@
                     </div>
                     <!-- buttons container  -->
                     <div class="buttons-container flex">
-                        <button class="flex">
+                        <button class="flex" id="overviewBtn">
                             <h3><span>01</span>OVERVIEW</h3>
                         </button>
-                        <button class="flex">
+                        <button class="flex" id="structureBtn">
                             <h3><span>02</span>Internal Structure</h3>
                         </button>
-                        <button class="flex">
+                        <button class="flex" id="geologyBtn">
                             <h3><span>03</span>Surface Geology</h3>
                         </button>
                     </div>
@@ -99,7 +107,7 @@
             <div class="hero-bottom">
                 <div class="card">
                     <div class="card-heading">
-                        <h4>Rotation times</h4>
+                        <h4  id="rotationTimeHeading">Rotation Time</h4>
                     </div>
                     <div class="card-texts">
                         <h2>58.6 Days</h2>
@@ -107,7 +115,15 @@
                 </div>
                 <div class="card">
                     <div class="card-heading">
-                        <h4>Rotation times</h4>
+                        <h4  id="revolutionTimeHeading">Revolution Time</h4>
+                    </div>
+                    <div class="card-texts">
+                        <h2>58.6 Days</h2>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-heading" >
+                        <h4 id="radiusHeading">Radius</h4>
                     </div>
                     <div class="card-texts">
                         <h2>58.6 Days</h2>
@@ -115,15 +131,7 @@
                 </div>
                 <div class="card">
                     <div class="card-heading">
-                        <h4>Rotation times</h4>
-                    </div>
-                    <div class="card-texts">
-                        <h2>58.6 Days</h2>
-                    </div>
-                </div>
-                <div class="card">
-                    <div class="card-heading">
-                        <h4>Rotation times</h4>
+                        <h4 id="temperatureHeading">Average Temp.</h4>
                     </div>
                     <div class="card-texts">
                         <h2>58.6 Days</h2>
@@ -135,4 +143,5 @@
     </main>
     <script src="script.js"></script>
 </body>
+
 </html>
