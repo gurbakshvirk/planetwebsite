@@ -1,0 +1,314 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url('assets/background-stars.svg');
+    background-repeat: no-repeat;
+    object-fit: cover;
+    background-color: #070724;
+}
+
+:root {
+    --font-primary: "Antonio";
+    --font-secondary: "League Spartan";
+    --main-text-transform: uppercase;
+    --headings-color: #FFFFFF;
+    --sub-headings-color: rgb(193, 193, 200);
+    --border-color: rgba(255, 255, 255, 0.200);
+    --link-color: rgba(255, 255, 255, 0.500);
+    --button-hover: rgba(216, 216, 216, 0.200);
+
+    --mercury-color: rgba(65, 158, 187);
+    --venus-color: rgba(237, 162, 73);
+    --earth-color: rgba(109, 46, 213);
+    --mars-color: rgba(209, 76, 50);
+    --jupiter-color: rgba(216, 58, 52);
+    --saturn-color: rgba(205, 81, 32);
+    --uranus-color: rgba(30, 193, 162);
+    --neptune-color: rgba(45, 104, 240);
+}
+
+ul li {
+    list-style-type: none;
+}
+
+a {
+    color: initial;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+button {
+    cursor: pointer;
+    background-color: transparent;
+    border: none;
+}
+
+.main-container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 14px;
+}
+
+.navbar {
+    border-bottom: 1px solid var(--border-color);
+}
+
+.flex {
+    display: flex;
+}
+
+.justify-content {
+    justify-content: space-between;
+}
+
+.logo {
+    font-family: var(--font-primary);
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: -0.05px;
+    text-transform: var(--main-text-transform);
+    color: var(--headings-color);
+    padding: 26px 0;
+}
+
+.navbar-buttons ul li{
+    font-family: var(--font-secondary);
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 25px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--sub-headings-color);
+    padding: 27px 17px;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.navbar-buttons ul li a:hover {
+    box-shadow: rgb(65, 158, 187) 0px 5px 0px 0px inset;
+}
+
+.hamburger {
+    display: none;
+    cursor: pointer;
+}
+
+.mobile-planet-nav-buttons {
+    display: flex;
+    justify-content: space-evenly;
+    border-top: 1px solid var(--border-color);
+}
+
+.mobile-planet-nav-buttons button {
+    padding: 18px 4.5px;
+    margin: 0 18px;
+    box-shadow: rgb(65, 158, 187) 0px -3px 0px inset;
+    color: var(--link-color);
+    text-transform: uppercase;
+}
+
+.sidebar {
+    position: absolute;
+    background-color: white;
+    top: 10%;
+    width: 90%;
+    margin: 0 20px;
+    display: none;
+}
+
+.sidebar-planet-list li {
+    padding: 22px;
+}
+
+.sidebar-planet-list li a {
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.hero {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.hero-top {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding-top: 120px;
+    gap: 32px;
+}
+
+.hero-image {
+    grid-column: span 2;
+    place-items: center;
+    width: 100%;
+}
+
+.planet-image {
+    padding: 60px 0;
+
+}
+
+/* .hero-image img {
+    padding: 0 auto;
+} */
+
+.heading h1 {
+    font-family: var(--font-primary);
+    font-weight: 500;
+    font-size: 80px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    color: var(--headings-color);
+    text-transform: uppercase;
+    padding-top: 20px;
+}
+
+.description {
+    font-family: var(--font-secondary);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 25px;
+    /* letter-spacing: 0px; */
+    color: var(--headings-color);
+    padding: 16px 0;
+    min-height: 180px;
+}
+
+.source-link {
+    font-family: Spartan;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 25px;
+    letter-spacing: 0px;
+    color: var(--link-color);
+}
+
+.wiki {
+    font-family: var(--font-secondary);
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 25px;
+    letter-spacing: 0px;
+    text-decoration: underline;
+    text-decoration-style: solid;
+    text-decoration-thickness: 0%;
+    color: var(--link-color);
+}
+
+.buttons-container {
+    flex-direction: column;
+    gap: 12px;
+    padding: 40px 0;
+}
+
+.buttons-container button h3 {
+    font-family: var(--font-secondary);
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 25px;
+    letter-spacing: 2.57px;
+    text-transform: uppercase;
+    color: var(--link-color);
+    border: 1px solid var(--border-color);
+    padding: 12px 28px;
+    gap: 25px;
+    width: 100%;
+}
+
+.hero-bottom {
+    display: flex;
+    gap: 30px;
+    padding: 72px 0;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--border-color);
+    padding: 20px 0 28px 23px;
+    width: 100%;
+}
+
+.card-heading h4 {
+    font-family: var(--font-secondary);
+    font-weight: 700;
+    font-size: 11px;
+    line-height: 25px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--link-color);
+}
+
+.card-texts h2 {
+    font-family: var(--font-primary);
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 100%;
+    letter-spacing: -1.5;
+    text-transform: uppercase;
+    color: var(--headings-color);
+}
+
+@media (max-width:768px) {
+    .navbar-wrapper {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .hero-top {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 0;
+    }
+
+    .hero-right {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .description {
+        max-width: 339px;
+    }
+}
+
+@media (max-width:700px) {
+    .navbar-buttons {
+        display: none;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .navbar-wrapper {
+        display: flex;
+        flex-direction: row;
+
+        justify-content: space-between;
+    }
+
+    .hero-right {
+        flex-direction: column;
+    }
+
+    .buttons-container {
+        display: none;
+    }
+
+    .hero-bottom {
+        flex-direction: column;
+    }
+
+    .card {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+}

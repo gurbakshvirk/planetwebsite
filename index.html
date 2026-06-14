@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planet Fact Site</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Antonio:wght@100..700&family=League+Spartan:wght@100..900&display=swap"
+        rel="stylesheet">
+</head>
+<body>
+    <header class="navbar">
+        <section class="main-container ">
+            <div class="flex justify-content navbar-wrapper">
+                <div class="logo">THE PLANETS</div>
+                <div class="navbar-buttons">
+                    <ul class="flex planet-list">
+                        <li class="planets">Mercury</li>
+                        <li class="planets">Venus</li>
+                        <li class="planets">earth</li>
+                        <li class="planets">mars</li>
+                        <li class="planets">jupiter</li>
+                        <li class="planets">saturn</li>
+                        <li class="planets">uranus</li>
+                        <li class="planets">neptune</li>
+                    </ul>
+                </div>
+                <div class="hamburger">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="17">
+                        <g fill="#FFF" fill-rule="evenodd">
+                            <path d="M0 0h24v3H0zM0 7h24v3H0zM0 14h24v3H0z" />
+                        </g>
+                    </svg>
+                </div>
+            </div>
+        </section>
+        <div class="mobile-planet-nav-buttons flex">
+            <button>overview</button>
+            <button>internal</button>
+            <button>surface</button>
+        </div>
+        <div class="sidebar">
+            <ul class="sidebar-planet-list">
+                    <li><span class=""></span><a href="">Mercury</a><span><img src="" alt=""/></span></li>
+                    <li><span class=""></span><a href="">Venus</a><span><img src="" alt=""/></span></li>
+                    <li><span class=""></span><a href="">earth</a><span><img src="" alt=""/></span></li>
+                    <li><span class=""></span><a href="">mars</a><span><img src="" alt=""/></span></li>
+                    <li><span class=""></span><a href="">jupiter</a><span><img src="" alt=""/></span></li>
+                    <li><span class=""></span><a href="">saturn</a><span><img src="" alt=""/></span></li>
+                    <li><span class=""></span><a href="">uranus</a><span><img src="" alt=""/></span></li>
+                    <li><span class=""></span><a href="">neptune</a><span><img src="" alt=""/></span></li>
+            </ul>
+        </div>
+    </header>
+    <main class="main-container">
+        <section class="hero">
+            <div class="hero-top">
+                <!-- image container -->
+                <div class="hero-image">
+                    <div class="planet-image"><img id="planetImage" src="assets/mercury'.svg" alt="planet-image" />
+                    </div>
+                </div>
+                <!-- headings description and buttons container  -->
+                <div class="hero-right">
+                    <!-- heading-description-source container  -->
+                    <div class="hero-description">
+                        <div class="heading">
+                            <h1 id="planetName">mercury</h1>
+                        </div>
+                        <div id="planetDescription" class="description">Mercury is the smallest planet in the Solar
+                            System and the closest to the
+                            Sun. Its orbit around
+                            the Sun takes 87.97 Earth days, the shortest of all the Sun's planets. Mercury is one of
+                            four
+                            terrestrial planets in the Solar System, and is a rocky body like Earth.
+                        </div>
+                        <div id="sourceLink" class="source-link">Source: <a href=""
+                                class="wiki">Wikipedia</a><span></span></div>
+
+                    </div>
+                    <!-- buttons container  -->
+                    <div class="buttons-container flex">
+                        <button class="flex">
+                            <h3><span>01</span>OVERVIEW</h3>
+                        </button>
+                        <button class="flex">
+                            <h3><span>02</span>Internal Structure</h3>
+                        </button>
+                        <button class="flex">
+                            <h3><span>03</span>Surface Geology</h3>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-bottom">
+                <div class="card">
+                    <div class="card-heading">
+                        <h4>Rotation times</h4>
+                    </div>
+                    <div class="card-texts">
+                        <h2>58.6 Days</h2>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-heading">
+                        <h4>Rotation times</h4>
+                    </div>
+                    <div class="card-texts">
+                        <h2>58.6 Days</h2>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-heading">
+                        <h4>Rotation times</h4>
+                    </div>
+                    <div class="card-texts">
+                        <h2>58.6 Days</h2>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-heading">
+                        <h4>Rotation times</h4>
+                    </div>
+                    <div class="card-texts">
+                        <h2>58.6 Days</h2>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
